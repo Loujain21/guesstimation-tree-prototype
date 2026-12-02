@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# participant data from the user study
+study_logs/
+
+# local Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
